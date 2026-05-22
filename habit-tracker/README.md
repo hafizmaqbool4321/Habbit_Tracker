@@ -1,12 +1,12 @@
-# 🚀 Habit Tracker - Internship Project
+#  Habit Tracker _ Internship Project
 
-## 📌 Project Description
+##  Project Description
 This is a weekly Habit Tracker web application built using React.  
 Users can add habits, track them daily in a weekly grid, view streaks, and navigate between weeks.
 
----
 
-## ⚙️ How to Run Locally
+
+##  How to Run Locally
 
 ### 1. Install dependencies
 
