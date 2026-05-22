@@ -41,6 +41,4 @@ http://localhost:5173
 
 
 ## Deployment
-(After deployment, add your link here)
-Example:
-https://your-app.vercel.app
+internship-projects-746jiglrx.vercel.app
